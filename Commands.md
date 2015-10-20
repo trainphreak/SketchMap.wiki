@@ -1,6 +1,6 @@
 <h3>/sketchmap create</h3>
 Usage: ``/sketchmap create <MAP-ID> <URL> [XFRAMES:YFRAMES] [public/private]``<br>
-Creates a new SketchMap using the image at the given URL. The image must be a JPEG or a PNG. If size is not specified, each dimension will be rounded up to the next multiple of 128 and the image will be stretched to match that size. If no privacy modifier is given, the new SketchMap will have the default modifier set in the config.yml file.
+Creates a new SketchMap using the image at the given URL. The image must be a JPEG or a PNG. If size is not specified, each dimension will be rounded up to the next multiple of 128 and the image will be stretched to match that size. If no privacy modifier is given, the new SketchMap will have the default modifier set in the config.yml file. You must have ``sketchmap.privacy`` to specify a privacy modifier.
 
 <h3>/sketchmap import</h3>
 Usage: ``/sketchmap import <MAP-ID> <FILENAME> [XFRAMES:YFRAMES] [public/private]``<br>
