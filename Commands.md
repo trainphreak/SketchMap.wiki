@@ -31,8 +31,12 @@ Permanently deletes a SketchMap. You must be the owner of the SketchMap or have 
 Usage: ``/sketchmap list [PAGE] or /sketchmap list mine [PAGE]``<br>
 Lists all available SketchMaps that you have access to (see permissions page for details on this). Using the 'mine' argument will only list SketchMaps you own. 
 
+<h3>/sketchmap info</h3>
+Usage: ``/sketchmap info <MAP-ID>``<br>
+Lists the owner's name and the size of a SketchMap. If the map is a private map and you are the owner or have privacy admin permissions, you will also see a list of the players allowed to access the SketchMap.
+
 <h3>/sketchmap help</h3>
 Usage: ``/sketchmap help``<br>
-Displays plugin and author information and lists all available subcommands
+Displays plugin and author information and lists all available subcommands.
 
 <br>NOTE: The console cannot use /sketchmap create or /sketchmap import. It can use any of the other commands on any SketchMap.
