@@ -18,7 +18,3 @@ I am not the original developer of SketchMap. You can find the original version 
 Having a lot of map items (several thousand) in one area can cause serious client-side lag, even on high-end machines. Try to not make incredibly large sketchmaps; 100x100 would be really cool, but if players can't get close enough to see it, is it really worth it?</br>
 You should also keep in mind that Minecraft has a hard limit of 32768 map items, so if you create large sketchmaps, you will use up that limit very quickly! (a 50x50 sketchmap uses 2500 map items)
 </br>
-
-<a href="https://github.com/trainphreak/SketchMap/wiki/Commands">Commands</a>
-</br>
-<a href="https://github.com/trainphreak/SketchMap/wiki/Configuration_and_Permissions">Configuration and permissions</a>
