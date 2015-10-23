@@ -23,8 +23,8 @@ Usage: ``/sketchmap info <MAP-ID>``<br>
 Lists the owner's name and the size of a SketchMap. If the map is a private map and you are the owner or have privacy admin permissions, you will also see a list of the players allowed to access the SketchMap.
 
 <h3>/sketchmap list</h3>
-Usage: ``/sketchmap list [PAGE] or /sketchmap list mine [PAGE]``<br>
-Lists all available SketchMaps that you have access to (see permissions page for details on this). Using the 'mine' argument will only list SketchMaps you own. 
+Usage: ``/sketchmap list [PAGE] or /sketchmap list <PLAYER-NAME> [PAGE]``<br>
+Lists all available SketchMaps that you have access to (see permissions page for details on this). Specifying a player's name will only list SketchMaps they own.
 
 <h3>/sketchmap permit<br>
 /sketchmap unpermit</h3>
