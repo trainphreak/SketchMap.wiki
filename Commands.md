@@ -8,7 +8,7 @@ Permanently deletes a SketchMap. You must be the owner of the SketchMap or have 
 
 <h3>/sketchmap get</h3>
 Usage: ``/sketchmap get <MAP-ID>``<br>
-Opens a fake chest containing all the map items that make up a SketchMap. You must be allowed to access the SketchMap you want to get (see /sketchmap privacy and /sketchmap permit).
+Opens a fake chest containing all the map items that make up a SketchMap. You must be allowed to access the SketchMap you want to get (see /sketchmap privacy and /sketchmap permit) or have privacy admin permissions.
 
 <h3>/sketchmap help</h3>
 Usage: ``/sketchmap help``<br>
@@ -24,7 +24,7 @@ Lists the owner's name and the size of a SketchMap. If the map is a private map 
 
 <h3>/sketchmap list</h3>
 Usage: ``/sketchmap list [PAGE] or /sketchmap list <PLAYER-NAME> [PAGE]``<br>
-Lists all available SketchMaps that you have access to (see permissions page for details on this). Specifying a player's name will only list SketchMaps they own.
+Lists all available SketchMaps that you have access to (all maps you own/are allowed to access, or all maps if you have privacy admin permissions). Specifying a player's name will only list SketchMaps they own.
 
 <h3>/sketchmap permit<br>
 /sketchmap unpermit</h3>
@@ -33,7 +33,7 @@ Adds a player to (or removes a player from) a SketchMap's list of players allowe
 
 <h3>/sketchmap place</h3>
 Usage: ``/sketchmap place <MAP-ID>``<br>
-Places a SketchMap on a wall, with the upper-left corner of the image on the block face you are looking at. You must be allowed to access the SketchMap you want to get (see /sketchmap privacy and /sketchmap permit).
+Places a SketchMap on a wall, with the upper-left corner of the image on the block face you are looking at. You must be allowed to access the SketchMap you want to get (see /sketchmap privacy and /sketchmap permit) or have privacy admin permissions.
 
 <h3>/sketchmap privacy</h3>
 Usage: ``/sketchmap privacy <MAP-ID> <public/private>``<br>
