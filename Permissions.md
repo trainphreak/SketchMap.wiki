@@ -20,7 +20,7 @@ Allows the player to use /sketchmap list.
 Exempts the player from the maximum number of owned SketchMaps set in the configuration file.
 
 <h3>sketchmap.ownlimit.#</h3>
-Sets the player's maximum number of owned SketchMaps. The player must also have sketchmap.size.defaultexempt for this limit to apply.
+Sets the player's maximum number of owned SketchMaps. The player must also have sketchmap.ownlimit.defaultexempt for this limit to apply.
 
 <h3>sketchmap.place</h3>
 Allows the player to use /sketchmap place.
